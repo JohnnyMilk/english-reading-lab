@@ -334,5 +334,23 @@
     "zh": "無法滿足的；需求極大的",
     "example_en": "The market showed an insatiable demand for faster computing.",
     "example_zh": "市場對更快速運算的需求似乎永無止境。"
+  },
+  "conglomerate": {
+    "definition_en": "a large company made up of several different businesses",
+    "zh": "企業集團；多角化集團",
+    "example_en": "The conglomerate operates in healthcare and logistics.",
+    "example_zh": "這家企業集團經營醫療與物流業務。"
+  },
+  "underpriced": {
+    "definition_en": "priced below its actual or reasonable value",
+    "zh": "定價過低的；價值被低估的",
+    "example_en": "Investors looked for underpriced assets.",
+    "example_zh": "投資人尋找價格低於合理價值的資產。"
+  },
+  "philanthropist": {
+    "definition_en": "a person who helps others by donating money or resources",
+    "zh": "慈善家",
+    "example_en": "The philanthropist funded a new hospital.",
+    "example_zh": "這位慈善家資助了一家新醫院。"
   }
 }
