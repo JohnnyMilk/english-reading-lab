@@ -214,5 +214,17 @@
     "zh": "表現優於預估；超越市場預期",
     "example_en": "The company beat estimates after strong demand lifted quarterly sales.",
     "example_zh": "強勁需求推升季度銷售額，使公司表現優於市場預估。"
+  },
+  "no-nonsense": {
+    "definition_en": "practical and direct, without unnecessary complications",
+    "zh": "務實直接的；不拐彎抹角的",
+    "example_en": "She takes a no-nonsense approach to solving problems.",
+    "example_zh": "她以務實直接的方式解決問題。"
+  },
+  "give away": {
+    "definition_en": "to give something to someone without asking for payment",
+    "zh": "贈送；捐贈",
+    "example_en": "The company gave away surplus equipment to a school.",
+    "example_zh": "公司將多餘的設備捐給一所學校。"
   }
 }
