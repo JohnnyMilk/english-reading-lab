@@ -352,5 +352,23 @@
     "zh": "慈善家",
     "example_en": "The philanthropist funded a new hospital.",
     "example_zh": "這位慈善家資助了一家新醫院。"
+  },
+  "fabrication": {
+    "definition_en": "the process of making a product or component from materials",
+    "zh": "製造；加工製造",
+    "example_en": "The supplier specializes in the fabrication of metal components.",
+    "example_zh": "這家供應商專精於金屬零件的加工製造。"
+  },
+  "consolidate": {
+    "definition_en": "to combine separate things into a single, more effective whole",
+    "zh": "整合；合併",
+    "example_en": "We plan to consolidate our warehouses into one distribution center.",
+    "example_zh": "我們計畫將各倉庫整合為一座配送中心。"
+  },
+  "mitigate": {
+    "definition_en": "to make a problem or risk less serious",
+    "zh": "減輕；降低（風險或影響）",
+    "example_en": "The team added a backup supplier to mitigate delivery risks.",
+    "example_zh": "團隊增加一家備援供應商，以降低交貨風險。"
   }
 }
