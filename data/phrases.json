@@ -226,5 +226,17 @@
     "zh": "贈送；捐贈",
     "example_en": "The company gave away surplus equipment to a school.",
     "example_zh": "公司將多餘的設備捐給一所學校。"
+  },
+  "decline to comment": {
+    "definition_en": "to choose not to give an opinion or statement when asked",
+    "zh": "拒絕置評；不予評論",
+    "example_en": "The company declined to comment on the ongoing negotiations.",
+    "example_zh": "公司拒絕評論正在進行的談判。"
+  },
+  "be slated to": {
+    "definition_en": "to be scheduled or expected to do something",
+    "zh": "預定；預計將",
+    "example_en": "The new production line is slated to open in June.",
+    "example_zh": "新產線預定於六月啟用。"
   }
 }
