@@ -370,5 +370,23 @@
     "zh": "減輕；降低（風險或影響）",
     "example_en": "The team added a backup supplier to mitigate delivery risks.",
     "example_zh": "團隊增加一家備援供應商，以降低交貨風險。"
+  },
+  "unanimously": {
+    "definition_en": "with everyone involved agreeing",
+    "zh": "一致地；全體同意地",
+    "example_en": "The committee unanimously approved the new safety procedure.",
+    "example_zh": "委員會一致通過新的安全程序。"
+  },
+  "exacerbate": {
+    "definition_en": "to make an existing problem worse",
+    "zh": "加劇；使惡化",
+    "example_en": "Further delays could exacerbate the shortage of raw materials.",
+    "example_zh": "進一步延誤可能加劇原物料短缺。"
+  },
+  "volatility": {
+    "definition_en": "the tendency to change quickly and unpredictably",
+    "zh": "波動性；不穩定性",
+    "example_en": "Price volatility makes annual budgeting more difficult.",
+    "example_zh": "價格波動使年度預算編列更加困難。"
   }
 }
