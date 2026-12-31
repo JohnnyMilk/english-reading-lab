@@ -238,5 +238,17 @@
     "zh": "預定；預計將",
     "example_en": "The new production line is slated to open in June.",
     "example_zh": "新產線預定於六月啟用。"
+  },
+  "weigh on": {
+    "definition_en": "to have a negative effect on something",
+    "zh": "對……造成壓力；拖累",
+    "example_en": "Higher borrowing costs may weigh on business investment.",
+    "example_zh": "借貸成本上升可能拖累企業投資。"
+  },
+  "keep under control": {
+    "definition_en": "to prevent something from becoming excessive or difficult to manage",
+    "zh": "使……維持在可控範圍內",
+    "example_en": "Regular inspections help keep production costs under control.",
+    "example_zh": "定期檢查有助於將生產成本維持在可控範圍內。"
   }
 }
